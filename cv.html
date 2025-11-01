@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CV - Habib Diallo</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body {
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  padding: 20px 0;
+}
+
+.partie_soda {
+  border: 1px solid black;
+  max-width: 900px;
+  margin: auto;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.partie1_soda {
+  display: flex;
+  flex-wrap: wrap;
+  animation: changementCouleur 5s infinite;
+  transition: background-color 5s ease;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes changementCouleur {
+  0% { background-color: green; }
+  50% { background-color: yellow; }
+  100% { background-color: red; }
+}
+
+.image_soda {
+  height: 150px;
+  width: 150px;
+  border-radius: 100%;
+  padding: 10px;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.image_soda:hover {
+  transform: scale(1.3);
+}
+
+.infos_soda {
+  margin-left: 30px;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.infos_soda h3 {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.infos_soda p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.infos_soda a {
+  color: white;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.infos_soda a:hover {
+  color: #FFD700;
+}
+
+.partie2_soda {
+  padding: 20px;
+}
+
+.cadre_soda {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 10px 5px 5px red;
+  margin-bottom: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.cadre_soda:hover {
+  background-color: antiquewhite;
+}
+
+.titre_soda {
+  text-align: center;
+  background-color: bisque;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+i.fa-solid {
+  animation: tourner 10s infinite;
+  margin-right: 8px;
+}
+
+@keyframes tourner {
+  0% {transform: rotate(0deg);}
+  100% {transform: rotate(360deg);}
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  margin: 8px 0;
+  padding-left: 20px;
+  position: relative;
+}
+
+ul li:before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: red;
+  font-weight: bold;
+}
+
+.section-content {
+  text-align: left;
+  margin-top: 10px;
+}
+
+.section-content p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.section-content b {
+  color: #2c3e50;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .partie_soda {
+    max-width: 100%;
+    margin: 10px;
+  }
+  
+  .partie1_soda {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .infos_soda {
+    margin-left: 0;
+    margin-top: 15px;
+  }
+  
+  .image_soda {
+    height: 120px;
+    width: 120px;
+  }
+  
+  .image_soda:hover {
+    transform: scale(1.4);
+  }
+  
+  .partie2_soda {
+    padding: 15px;
+  }
+  
+  .cadre_soda {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .infos_soda h3 {
+    font-size: 18px;
+  }
+  
+  .infos_soda p {
+    font-size: 14px;
+  }
+  
+  .image_soda {
+    height: 100px;
+    width: 100px;
+  }
+  
+  .section-content {
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="partie_soda">
+
+  <!-- Partie 1 : En-tête avec photo et infos -->
+  <div class="partie1_soda">
+    <img class="image_soda" src="img/DD.jpg" alt="Photo Habib Diallo" />
+
+    <div class="infos_soda">
+      <h3>Habib Diallo</h3>
+      <h3>Développeur Web & Mobile Full Stack</h3>
+      <p><i class="fa-solid fa-house"></i> Dakar, Sénégal</p>
+      <p><i class="fa-solid fa-phone"></i> 77 595 83 40</p>
+      <p><i class="fa-solid fa-envelope"></i> diallo6498h@gmail.com</p>
+      <p><i class="fa-brands fa-github"></i> <a href="https://github.com/Habibeee" target="_blank" style="color: white; text-decoration: underline;">GitHub</a></p>
+      <p><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/habib-diallo-26a183397/" target="_blank" style="color: white; text-decoration: underline;">LinkedIn</a></p>
+    </div>
+  </div>
+
+  <!-- Partie 2 : Contenu du CV -->
+  <div class="partie2_soda">
+    
+    <!-- Profil -->
+    <div>
+      <h3 class="cadre_soda"><i class="fa-solid fa-user-tie"></i> Profil</h3>
+      <div class="section-content">
+        <p>
+          Développeur web et mobile full stack certifié, formé à <b>Simplon Sénégal</b>.
+          Passionné par la création d'interfaces modernes et performantes, je conçois des applications
+          web et mobiles centrées sur l'expérience utilisateur.
+        </p>
+        <p>
+          Titulaire d'une licence en développement web et mobile à l'<b>Université Numérique Cheikh Hamidou Kane</b>,
+          j'ai également obtenu une certification en développement web frontend au <b>Groupe STEL</b> en 2019.
+        </p>
+        <p>
+          Parmi mes réalisations figurent des reproductions personnalisées des applications <b>Wave</b> et <b>Yango</b>,
+          ainsi que la plateforme <b>TransDigiSN</b> dédiée à la mise en relation entre transitaires et clients.
+        </p>
+      </div>
+    </div>
+
+    <!-- Expérience professionnelle -->
+    <div>
+      <h3 class="cadre_soda"><i class="fa-solid fa-briefcase"></i> Expérience professionnelle</h3>
+      <div class="section-content">
+        <p><b>Agent transitaire | Sous-traitant NSTI</b> <br> 
+        <i>Port Autonome de Dakar | 2021 – 2024</i></p>
+        <ul>
+          <li>Gestion du dédouanement et de la facturation des conteneurs et véhicules</li>
+          <li>Suivi des opérations d'import/export et coordination avec les clients et la douane</li>
+          <li>Assistance logistique et administrative sur le terrain</li>
+        </ul>
+
+        
+      </div>
+    </div>
+
+    <!-- Compétences -->
+    <div>
+      <h3 class="cadre_soda"><i class="fa-solid fa-code"></i> Compétences techniques</h3>
+      <div class="section-content">
+        <div class="row">
+          <div class="col-md-6">
+            <ul>
+              <li><b>Frontend :</b> HTML, CSS, Bootstrap, Bulma, React, Angular</li>
+              <li><b>Backend :</b> Node.js, Express</li>
+              <li><b>Mobile :</b> React Native</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <ul>
+              <li><b>Base de données :</b> MySQL, MongoDB</li>
+              <li><b>Outils :</b> Git, GitHub, Trello, Figma</li>
+              <li><b>Méthodologies :</b> Gestion Agile (Scrum, Kanban)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Études -->
+    <div>
+      <h3 class="cadre_soda"><i class="fa-solid fa-graduation-cap"></i> Formations</h3>
+      <div class="section-content">
+        <ul>
+          <li><b>Certification Développeur Web & Mobile Full Stack</b> – Simplon Sénégal (2025)</li>
+          <li><b>Licence en Développement Web et Mobile</b> – Université Numérique Cheikh Hamidou Kane (2020–2023)</li>
+          <li><b>Certification en Développement Web Frontend</b> – Groupe STEL (2019)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Projets -->
+    <div>
+      <h3 class="cadre_soda"><i class="fa-solid fa-diagram-project"></i> Projets réalisés</h3>
+      <div class="section-content">
+        <ul>
+          <li><b>TransDigiSN :</b> Plateforme web reliant transitaires et clients 
+            <br><a href="https://lien-vers-transdigisn.com" target="_blank" style="color: #007bff; text-decoration: underline;">🔗 Voir le projet</a>
+          </li>
+          <li><b>Yango Clone :</b> Application mobile inspirée de Yango, réalisée avec React Native</li>
+          <li><b>Wave Clone :</b> Application web et mobile personnalisée avec mes propres couleurs</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Footer -->
+   
+
+</div>
+
+<footer class="text-center mt-4">
+  <p class="text-muted">&copy; 2025 Habib Diallo – Toute reproduction est interdite.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

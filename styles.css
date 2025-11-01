@@ -1,0 +1,174 @@
+/* ================================
+   STYLE ORIGINAL (vert → jaune → rouge)
+   Centré au milieu du body
+================================ */
+
+/* Animation du fond d'en-tête */
+@keyframes changementCouleur {
+  0% { background-color: green; }
+  50% { background-color: yellow; }
+  100% { background-color: red; }
+}
+
+/* Conteneur global du CV */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* centré verticalement */
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Conteneur principal du CV */
+.partie_soda {
+  border: 1px solid black;
+  width: 700px; /* taille d’origine */
+  margin: auto;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+/* En-tête animé (vert → jaune → rouge) */
+.partie1_soda {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: changementCouleur 5s infinite;
+  transition: background-color 1s ease;
+  color: black;
+}
+
+/* Photo de profil ronde */
+.imgP {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+  margin: 10px;
+  transition: transform 0.5s ease;
+}
+
+.imgP:hover {
+  transform: scale(1.1);
+}
+
+/* Informations personnelles */
+.infos_soda {
+  margin-left: 40px;
+}
+
+.infos_soda h3:first-child {
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.infos_soda h3:nth-child(2) {
+  color: #222;
+  font-weight: 600;
+}
+
+.infos_soda p {
+  margin: 3px 0;
+  font-size: 1rem;
+}
+
+/* Corps du CV */
+.partie2_soda {
+  padding: 20px;
+}
+
+/* Titres de sections */
+.cadre_soda {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 8px 4px 6px red; /* ombrage rouge original */
+  text-transform: uppercase;
+  font-weight: bold;
+  background-color: white;
+  margin-bottom: 15px;
+}
+
+.cadre_soda:hover {
+  background-color: antiquewhite;
+}
+
+/* Icônes animées */
+i.fa-solid {
+  animation: tourner 10s infinite linear;
+  margin-right: 5px;
+}
+
+@keyframes tourner {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Listes et paragraphes */
+ul {
+  margin-left: 25px;
+  padding-left: 0;
+}
+
+ul li {
+  list-style: none;
+  margin-bottom: 5px;
+}
+
+p {
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* Pied de page */
+footer {
+  text-align: center;
+  padding: 10px;
+}
+
+footer p {
+  background-color: #2C3E50;
+  color: #ECF0F1;
+  padding: 8px 15px;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsivité (mobile) */
+@media (max-width: 768px) {
+  .partie_soda {
+    width: 90%;
+  }
+
+  .partie1_soda {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .infos_soda {
+    margin-left: 0;
+  }
+
+  .imgP {
+    width: 120px;
+    height: 120px;
+  }
+
+  .cadre_soda {
+    font-size: 0.95rem;
+  }
+
+  p, ul li {
+    font-size: 0.9rem;
+  }
+}
